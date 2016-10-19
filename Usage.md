@@ -7,4 +7,4 @@ classes at which point the EtClient class will still act as the intercessor
 to the server.
 
 
-1.  [EtClient](https://github.com/zikezhang/exacttarget/wiki/EtClient) 
+1.  [EtClient](https://github.com/zikezhang/exacttarget/wiki/EtClient-Simple-Usage) 
